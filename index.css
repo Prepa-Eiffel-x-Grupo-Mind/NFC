@@ -1,0 +1,68 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background-color: rgb(34, 46, 66);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    font-family: 'Inter-Regular';
+}
+
+.contenedor-principal {
+    background-image: url(static/images/azul.jpg);
+    width: 32em;
+    max-width: 100%;
+    height: 89%;
+    background-size: cover;
+    background-position: bottom;
+    border-radius: 5em 5em 0em 0em;
+    align-items: center;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+
+}
+
+.circle {
+    overflow: hidden;
+    width: 3em;
+    height: 3em;
+    display: flex;
+    justify-content: flex-end;
+    justify-content: center;
+    align-items: center;
+    border-radius: 17px;
+    background-color: white;
+    margin-bottom: 3%;
+}
+
+.circle img {
+    width: 100%;
+}
+
+.linea {
+
+    width: 100%;
+    height: .05em;
+    background-color: white;
+    margin-bottom: 45px;
+    opacity: 25%;
+}
+
+.botones {
+    display: flex;
+    margin-bottom: 49px;
+}
+
+
+.imagenuser {
+
+    margin-right: 49px;
+}
