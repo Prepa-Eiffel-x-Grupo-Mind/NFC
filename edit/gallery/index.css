@@ -1,0 +1,64 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-top: 45px;
+    margin-left: 45px;
+}
+
+body {
+    background-color: rgb(34, 46, 66);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    font-family: 'Inter-Regular';
+}
+
+.contenedor-principal {
+    position: relative;
+    background-image: url(/static/images/azul.jpg);
+    width: 32em;
+    max-width: 100%;
+    height: 89%;
+    background-size: cover;
+    background-position: bottom;
+    border-radius: 5em 5em 0em 0em;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.contenedor-principal a {
+    text-decoration: none;
+}
+
+.boton {
+    align-items: center;
+    padding: 20px 75px;
+    border: 3px solid white;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+.boton img {
+    width: 35px;
+}
+
+.done {
+    color: white;
+    align-items: center;
+    padding: 0px 25px;
+    border: 3px solid white;
+    border-radius: 20px;
+}
