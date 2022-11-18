@@ -1,0 +1,17 @@
+{
+  "name": "chismografo",
+  "version": "1.0.0",
+  "description": "a question test about personal stuff",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "vercel"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express.js": "^1.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^28.4.17"
+  }
+}
