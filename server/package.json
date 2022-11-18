@@ -4,6 +4,7 @@
   "description": "a question test about personal stuff",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
     "deploy": "vercel"
   },
   "author": "",

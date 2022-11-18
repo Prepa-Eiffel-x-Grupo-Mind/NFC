@@ -1,7 +1,7 @@
 const http = require("http");
 
 module.exports = async (app) => {
-  await require("./db.js").init();
+
   server = http.createServer(app);
 
   server.on("listening", () => {
