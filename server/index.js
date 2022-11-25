@@ -11,25 +11,24 @@ app.use(cors());
 // app.use("/static", express.static(path.join(__dirname, "public")));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-app.get("/socials", async (req, res) => {
+app.get("/socials/:user", async (req, res) => {
+  const { user: username } = req.params;
   const client = new Client({
     user: "postgres",
-    host: "containers-us-west-54.railway.app",
+    host: "containers-us-west-41.railway.app",
     database: "railway",
-    password: "XbQ7oUCb3sgArGNMBKln",
-    port: 5821,
+    password: "ifEBrXSfm2Foh1Nrda5V",
+    port: 6201,
   });
+
 
   await client.connect();
 
-  const ress = await client.query('Select * from "user"');
-  const responseSOCIALS = await client.query("Select * from socials");
-
+  const ress = await client.query(`Select * from "user" where name='${username}'`);
   const [user] = ress.rows;
+  const responseSOCIALS = await client.query(`Select * from socials where user_id='${user.id}'`);
   const socials = responseSOCIALS.rows.map(rowtoobject);
   console.log(socials)
-
-
   await client.end();
 
   return res.status(200).json({
